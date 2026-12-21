@@ -28,22 +28,22 @@
         "tsc": "tsc -p tsconfig.json"
     },
     "dependencies": {
-        "@portabletext/react": "8.0.1"
+        "@portabletext/react": "8.0.2"
     },
     "devDependencies": {
         "@eslint/js": "10.0.1",
-        "@navikt/aksel-icons": "8.21.0",
-        "@navikt/ds-css": "8.21.0",
-        "@navikt/ds-react": "8.21.0",
-        "@types/react": "19.3.0",
+        "@navikt/aksel-icons": "8.24.0",
+        "@navikt/ds-css": "8.24.0",
+        "@navikt/ds-react": "8.24.0",
+        "@types/react": "19.3.3",
         "@types/react-dom": "19.3.0",
-        "eslint": "10.14.0",
+        "eslint": "10.17.0",
         "eslint-plugin-react-hooks": "7.1.1",
         "react": "19.3.1",
         "react-dom": "19.3.1",
         "typescript": "6.0.3",
-        "typescript-eslint": "8.72.1",
-        "vite": "8.3.5"
+        "typescript-eslint": "8.75.0",
+        "vite": "8.4.3"
     },
     "peerDependencies": {
         "@navikt/aksel-icons": "8.x",
